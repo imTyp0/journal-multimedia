@@ -1,2 +1,6 @@
-# journal-multimedia
+# Journal de bord de David de Montgaillard
+---
+Créé pour le cours Introduction à la création multimédia (582 705 MO, A26).
 
+# Liste de projets
+- 
