@@ -18,8 +18,8 @@ d'écritures.
   de texte.
 
 ## Inspirations
-- [Plusieurs cartes Magic](../images/TP1/sources/) que j'ai récupérées sur
-[scryfall.com](www.scryfall.com)
+- [Plusieurs cartes Magic](www.codeberg.org/typ0/journal-multimedia/images/TP1/sources/) que j'ai récupérées sur
+[scryfall.com](https://www.scryfall.com)
 
 ## Usages de l'IA (le cas échéant)
 - **Outil** :
